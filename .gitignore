@@ -1,0 +1,42 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-wheel-metadata/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+
+# Data files
+data/raw/
+data/processed/
+
+# Notebook artifacts
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# pytest / cache
+.pytest_cache/
+coverage/
+.coverage
+
+# Streamlit / cache
+.streamlit/
+
+# Logs
+logs/
+*.log
